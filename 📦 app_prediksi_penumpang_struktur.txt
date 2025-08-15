@@ -1,0 +1,23 @@
+📦 04_Koding_Python/
+├── 📄 .streamlit/
+│   └── 📄 config.toml				# File konfigurasi Streamlit
+├── 📄 data/
+│   └── 📄 penumpang_2024.csv			# Folder untuk data training atau data tahun 2024
+│   └── 📄 penumpang_2025.csv			# Folder untuk data testing atau data tahun 2025
+├── 📄 prediksi.py						# File utama yang menjalankan aplikasi
+├── 📄 baca_debug.py
+├── 📁 modules/
+│   ├── 📄 ui.py						# Komponen UI: header, sidebar, footer
+│   └── 📄 logic.py					# Logika inti: pemodelan, evaluasi, prediksi
+└── 📁 pages/
+    ├── 📄 upload.py					# Halaman untuk mengunggah data
+    └── 📄 deployment.py				# Halaman untuk tahap Deployment
+    └── 📄 data_analysis.py
+    └── 📄 modeling_evaluation.py
+
+
+python baca_debug.py
+python -m streamlit run prediksi.py
+
+
+
